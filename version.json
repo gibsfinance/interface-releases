@@ -1,14 +1,24 @@
 {
   "schema": 1,
   "name": "gibs-finance-interface",
-  "sequence": 167,
+  "sequence": 168,
   "channels": {
-    "staging": "1.32.1+63168c1",
+    "staging": "1.33.0+54f82b3",
     "master": "1.32.1+b4cd8e0"
   },
   "latest": "1.32.1+b4cd8e0",
   "defaultChannel": "master",
   "releases": [
+    {
+      "id": "1.33.0+54f82b3",
+      "version": "1.33.0",
+      "commit": "54f82b34f7f7d9ba84cc011bdf7a7c08b0d543a7",
+      "cid": "bafybeifeuzijmphxnoaxjphzehictsbolubh2tvu64we36oifelefvfxa4",
+      "publishedAt": "2026-12-07T22:50:40.422Z",
+      "carSha256": "46dd53432b0f24a113eeecdcaad3962ebe8e4d1ee3490f74309ce0103510995b",
+      "branch": "staging",
+      "channel": "staging"
+    },
     {
       "id": "1.32.1+63168c1",
       "version": "1.32.1",
@@ -496,16 +506,6 @@
       "cid": "bafybeiffrexuxeajb7kxgtwbhxnmgscrrnkjplx46bgpfsztuuhg2hvtne",
       "publishedAt": "2026-11-02T19:48:13.769Z",
       "carSha256": "66b729d06c83b19e57ccfd7f350e75cfa2847dd439c24eadddfbc736a0f241b6",
-      "branch": "staging",
-      "channel": "staging"
-    },
-    {
-      "id": "1.27.0+71fc512",
-      "version": "1.27.0",
-      "commit": "71fc51268b43e4316e75ebf2e8e63899303c3bff",
-      "cid": "bafybeiaesu7et5dhddzbveyt2lxodvd7zc4hfyybqlpltcjurat7na7cti",
-      "publishedAt": "2026-10-27T16:39:42.110Z",
-      "carSha256": "f29e4650ff6aac18b5759e298ec7e08a8ecc86dd9aede88ff102e917d5f1215a",
       "branch": "staging",
       "channel": "staging"
     }
