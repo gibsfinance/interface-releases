@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "name": "gibs-finance-interface",
-  "sequence": 168,
+  "sequence": 169,
   "channels": {
     "staging": "1.33.0+54f82b3",
-    "master": "1.32.1+b4cd8e0"
+    "master": "1.33.0+54f82b3"
   },
-  "latest": "1.32.1+b4cd8e0",
+  "latest": "1.33.0+54f82b3",
   "defaultChannel": "master",
   "releases": [
     {
@@ -513,8 +513,8 @@
   "gateways": [
     "inbrowser.link"
   ],
-  "ipfs_address": "bafybeiebfi6rx67empzoeagxtcwj6ttkgopvgfqkeabcxc6mxrgsl4gvfm",
+  "ipfs_address": "bafybeifeuzijmphxnoaxjphzehictsbolubh2tvu64we36oifelefvfxa4",
   "ipfs_gateways": [
-    "https://bafybeiebfi6rx67empzoeagxtcwj6ttkgopvgfqkeabcxc6mxrgsl4gvfm.ipfs.inbrowser.link/"
+    "https://bafybeifeuzijmphxnoaxjphzehictsbolubh2tvu64we36oifelefvfxa4.ipfs.inbrowser.link/"
   ]
 }
